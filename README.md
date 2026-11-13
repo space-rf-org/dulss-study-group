@@ -36,8 +36,7 @@ Archive: [newsletter]({{ '/newsletter/' | relative_url }})
 
 ## Upcoming events
 
-- **ChronoQuorum: Letting the Clock Order, and What That Buys** — October 13, 2026
-  Sign up: [https://luma.com/7acwsfu1](https://luma.com/7acwsfu1)
+TBD
 
 ---
 
@@ -49,6 +48,7 @@ Archive: [newsletter]({{ '/newsletter/' | relative_url }})
 <th align="right">#</th>
 <th>Title</th>
 <th>Date</th>
+<th>Announcement</th>
 </tr>
 </thead>
 <tbody>
@@ -56,21 +56,25 @@ Archive: [newsletter]({{ '/newsletter/' | relative_url }})
 <td align="right">001</td>
 <td><a href="https://space-rf-org.github.io/dulss-study-group/001/slides.html">Exploring TigerBeetle: Debit/Credit Transactions in Conventional Databases vs. First-Class Primitives</a></td>
 <td>July 15, 2026</td>
+<td><a href="https://luma.com/423dud25">Luma</a></td>
 </tr>
 <tr>
 <td align="right">002</td>
 <td><a href="https://space-rf-org.github.io/dulss-study-group/002/slides.html">Exploring TigerBeetle, part 2: Viewstamped Replication (VSR) Consensus Protocol</a></td>
 <td>August 19, 2026</td>
+<td><a href="https://luma.com/q52i04r2">Luma</a></td>
 </tr>
 <tr>
 <td align="right">003</td>
 <td><a href="https://docs.google.com/presentation/d/1vrbdzg5s5BxzpBQyRrsSGHYNf-O-6ivpZ59OTLnumyI/view">Antithesis: First-Principles Approaches to Testing Ultra-Large State Spaces</a></td>
 <td>September 16, 2026</td>
+<td><a href="https://luma.com/pi2avdmy">Luma</a></td>
 </tr>
 <tr>
 <td align="right">004</td>
 <td><a href="./004/ChronoQuorum.html">ChronoQuorum: Letting the Clock Order, and What That Buys</a></td>
 <td>October 13, 2026</td>
+<td><a href="https://luma.com/7acwsfu1">Luma</a></td>
 </tr>
 </tbody>
 </table>
