@@ -36,8 +36,9 @@ Archive: [newsletter]({{ '/newsletter/' | relative_url }})
 
 ## Upcoming events
 
-TBD
 
+-- **Mathematical Foundations: Every Claim Is a Claim About a Model**, January 21, 2027
+-  Sign up: [https://luma.com/pxx2e0yo](https://luma.com/pxx2e0yo)
 ---
 
 ## Presentations
@@ -75,6 +76,12 @@ TBD
 <td><a href="./004/ChronoQuorum.html">ChronoQuorum: Letting the Clock Order, and What That Buys</a></td>
 <td>October 13, 2026</td>
 <td><a href="https://luma.com/7acwsfu1">Luma</a></td>
+</tr>
+<tr>
+<td align="right">005</td>
+<td><a href="./005/ChronoQuorum.html">Mathematical Foundations: Every Claim is a Claim About a Model</a></td>
+<td>January 21, 2027</td>
+<td><a href="https://luma.com/pxx2e0yo">Luma</a></td>
 </tr>
 </tbody>
 </table>
