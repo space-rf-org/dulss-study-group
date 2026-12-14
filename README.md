@@ -79,7 +79,7 @@ Archive: [newsletter]({{ '/newsletter/' | relative_url }})
 </tr>
 <tr>
 <td align="right">005</td>
-<td><a href="./005/ChronoQuorum.html">Mathematical Foundations: Every Claim is a Claim About a Model</a></td>
+<td><a href="https://space-rf.org/books/dulss/volume-1/>Mathematical Foundations: Every Claim is a Claim About a Model"</a></td>
 <td>January 21, 2027</td>
 <td><a href="https://luma.com/pxx2e0yo">Luma</a></td>
 </tr>
